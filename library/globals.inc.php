@@ -450,7 +450,7 @@ $GLOBALS_METADATA = [
         'main_menu_logo_link' => [
             xl('Main menu logo link URL'),
             'text',
-            'https://www.open-emr.org/',
+            '',
             xl('URL the main menu logo links to. Leave blank to make the logo non-clickable.'),
         ],
 
@@ -464,7 +464,7 @@ $GLOBALS_METADATA = [
         'online_support_link' => [
             xl('Online Support Link'),
             'text',                           // data type
-            'http://open-emr.org/',
+            '',
             xl('URL to a support page.')
         ],
 

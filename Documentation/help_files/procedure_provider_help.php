@@ -4,7 +4,7 @@
  * Message Center Help.
  *
  * @package   OpenEMR
- * @link      https://www.open-emr.org
+ * @link      #
  * @author Ranganath Pathak <pathak@scrs1.org>
  * @copyright Copyright (c) 2018 Ranganath Pathak <pathak@scrs1.org>
  * @version 1.0.0

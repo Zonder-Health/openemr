@@ -129,7 +129,7 @@ class FhirRelatedPersonRestController
                                 ],
                                 [
                                     'system' => 'email',
-                                    'value' => 'example@open-emr.org',
+                                    'value' => 'example@zonder.health',
                                     'use' => 'home',
                                 ],
                             ],

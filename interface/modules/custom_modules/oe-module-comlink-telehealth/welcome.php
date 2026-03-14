@@ -191,7 +191,7 @@ $isCoreConfigured = $globalConfig->isTelehealthCoreSettingsConfigured() === true
             <div class="row mb-5">
                 <div class="col">
                     <h4><?php echo xlt("Access the documentation by clicking the link below"); ?></h4>
-                    <a href="https://www.open-emr.org/wiki/index.php/Comlink_Telehealth" target="_blank"><?php echo xlt("Comlink Telehealth Module Instructions"); ?></a>
+                    <?php echo xlt("Comlink Telehealth Module Instructions"); ?>
                     <p><?php echo xlt("The documentation will open in a new tab"); ?></p>
                 </div>
             </div>

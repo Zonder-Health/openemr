@@ -4,7 +4,7 @@
  * Report Dashboard Help.
  *
  * @package   OpenEMR
- * @link      https://www.open-emr.org
+ * @link      #
  * @author Ranganath Pathak <pathak@scrs1.org>
  * @copyright Copyright (c) 2018 Ranganath Pathak <pathak@scrs1.org>
  * @license   https://github.com/openemr/openemr/blob/master/LICENSE GNU General Public License 3
@@ -312,7 +312,7 @@ require_once("../../interface/globals.php");
                     <p><?php echo xlt("Assign the message to the correct patient by clicking Patient: Click to select, assign a Type and forward the message on to the correct clinician or staff member");?>.</p>
 
                     <p><?php echo xlt("More information on the use of phiMail messages is available here");?>.
-                        <a href="https://www.open-emr.org/wiki/index.php/Direct" rel="noopener" target="_blank"><i class="fa fa-external-link-alt text-primary" aria-hidden="true" data-original-title="" title=""></i></a>
+                        <a href="#" rel="noopener" target="_blank"><i class="fa fa-external-link-alt text-primary" aria-hidden="true" data-original-title="" title=""></i></a>
                     </p>
 
                     <p><?php echo xlt("Detailed information on how to setup and troubleshoot phiMail messages is available here");?>.

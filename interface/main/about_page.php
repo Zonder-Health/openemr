@@ -36,7 +36,7 @@ $versionService = new VersionService();
 
 // Auto-generate the link if no override is specified. This is tied directly to the OpenEMR Wiki
 $userManual = (OEGlobalsBag::getInstance()->get('user_manual_link') === '')
-    ? "https://open-emr.org/wiki/index.php/OpenEMR_" . $versionService->asString(false, false) . "_Users_Guide"
+    ? "#"
     : OEGlobalsBag::getInstance()->get('user_manual_link');
 
 // Collect registered email, if applicable

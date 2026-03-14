@@ -4,7 +4,7 @@
  * OpenEMR Installation Help.
  *
  * @package   OpenEMR
- * @link      https://www.open-emr.org
+ * @link      #
  * @author Ranganath Pathak <pathak@scrs1.org>
  * @copyright Copyright (c) 2019 Ranganath Pathak <pathak@scrs1.org>
  * @license   https://github.com/openemr/openemr/blob/master/LICENSE GNU General Public License 3
@@ -47,7 +47,7 @@
                         <a href="#section12"><?php echo ("Click here");?></a>
                     </p>
 
-                    <p><?php echo ("OpenEMR is a Free and Open Source electronic health records and medical practice management application");?>.</p>
+                    <p><?php echo ("Zonder is an electronic health records and medical practice management application");?>.</p>
 
                     <p><?php echo ("It is ONC Certified and it features a fully integrated electronic health records, practice management, scheduling, electronic billing application and a whole lot more");?>.</p>
 
@@ -59,7 +59,7 @@
 
                     <p><i class="fa fa-lightbulb-o fa-lg  oe-text-green" aria-hidden="true"></i>&nbsp <?php echo ("To do so read the introduction section first and start the installation. You can click and jump to the help section of any particular step at any time");?>.</p>
 
-                    <p><?php echo ("Being an open source application you have full access to the source code and the ability to modify it as you wish");?>.</p>
+                    <p><?php echo ("Contact your Zonder administrator for support and customisation options");?>.</p>
 
                     <p><?php echo ("OpenEMR is a three-tier web database application, the day to day user interacts with it via a web browser");?>.</p>
 
@@ -521,8 +521,8 @@
                     <p><?php echo ("Before you start using the application for clinical work you need to do the following");?>:</p>
                         <ul>
                             <li><?php echo ("Customize your settings under Administration > Globals"); ?></li>
-                            <li><?php echo ("Setup the clinic"); ?> <a href="https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#Installation_Manuals" rel="noopener"  target="_blank"><i class="fa fa-external-link-alt text-primary" aria-hidden="true" data-original-title="" title=""></i></a></li>
-                            <li><?php echo ("Secure and harden the application"); ?> <a href="https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#Security_.2F_Hardening" rel="noopener"  target="_blank"><i class="fa fa-external-link-alt text-primary" aria-hidden="true" data-original-title="" title=""></i></a></li>
+                            <li><?php echo ("Setup the clinic"); ?> <a href="#" rel="noopener"  target="_blank"><i class="fa fa-external-link-alt text-primary" aria-hidden="true" data-original-title="" title=""></i></a></li>
+                            <li><?php echo ("Secure and harden the application"); ?> <a href="#" rel="noopener"  target="_blank"><i class="fa fa-external-link-alt text-primary" aria-hidden="true" data-original-title="" title=""></i></a></li>
                             <li><?php echo ("Implement a backup and recovery strategy"); ?></li>
                         </ul>
 

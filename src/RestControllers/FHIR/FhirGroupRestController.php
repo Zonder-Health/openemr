@@ -3,7 +3,7 @@
 /**
  * FhirGroupRestController.php
  * @package openemr
- * @link      https://www.open-emr.org
+ * @link      #
  * @author    Stephen Nielson <stephen@nielson.org>
  * @copyright Copyright (c) 2021 Stephen Nielson <stephen@nielson.org>
  * @license   https://github.com/openemr/openemr/blob/master/LICENSE GNU General Public License 3
@@ -42,7 +42,7 @@ class FhirGroupRestController
      */
     #[OA\Get(
         path: '/fhir/Group/{uuid}',
-        description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>",
+        description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>",
         tags: ['fhir'],
         parameters: [
             new OA\Parameter(
@@ -56,7 +56,7 @@ class FhirGroupRestController
         responses: [
             new OA\Response(
                 response: '200',
-                description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>"
+                description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>"
             ),
             new OA\Response(response: '400', ref: '#/components/responses/badrequest'),
             new OA\Response(response: '401', ref: '#/components/responses/unauthorized'),
@@ -77,7 +77,7 @@ class FhirGroupRestController
      */
     #[OA\Get(
         path: '/fhir/Group',
-        description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>",
+        description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>",
         tags: ['fhir'],
         parameters: [
             new OA\Parameter(

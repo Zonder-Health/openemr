@@ -4,7 +4,7 @@
  * Access Control List Help.
  *
  * @package   OpenEMR
- * @link      https://www.open-emr.org
+ * @link      #
  * @author    Ranganath Pathak <pathak01@hotmail.com>
  * @copyright Copyright (c) 2017 Ranganath Pathak <pathak01@hotmail.com>
  * @license   https://github.com/openemr/openemr/blob/master/LICENSE GNU General Public License 3
@@ -259,7 +259,7 @@ use OpenEMR\Core\Header;
 
                 <p><?php echo xlt("You have to have an understanding how the program is structured and the ability and willingness to modify the underlying code."); ?></p>
 
-                <p><?php echo xlt("Click on the the following link to learn more about what is involved."); ?><strong><a href="http://www.open-emr.org/wiki/index.php/ACL_Fine_Granular_Control" rel="noopener" target="_blank"><?php echo xlt("ACL Fine Granular Control"); ?></a></strong></p>
+                <p><?php echo xlt("Click on the the following link to learn more about what is involved."); ?><strong><a href="#" rel="noopener" target="_blank"><?php echo xlt("ACL Fine Granular Control"); ?></a></strong></p>
 
                 <p><?php echo xlt("Best of Luck."); ?> :)</p>
             </div>

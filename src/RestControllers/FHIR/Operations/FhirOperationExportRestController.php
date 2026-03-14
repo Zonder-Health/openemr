@@ -123,10 +123,10 @@ class FhirOperationExportRestController
      */
     #[OA\Get(
         path: '/fhir/$export',
-        description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>",
+        description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>",
         tags: ['fhir'],
         responses: [
-            new OA\Response(response: '200', description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>"),
+            new OA\Response(response: '200', description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>"),
             new OA\Response(response: '400', ref: '#/components/responses/badrequest'),
             new OA\Response(response: '401', ref: '#/components/responses/unauthorized'),
         ],
@@ -134,10 +134,10 @@ class FhirOperationExportRestController
     )]
     #[OA\Get(
         path: '/fhir/Patient/$export',
-        description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>",
+        description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>",
         tags: ['fhir'],
         responses: [
-            new OA\Response(response: '200', description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>"),
+            new OA\Response(response: '200', description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>"),
             new OA\Response(response: '400', ref: '#/components/responses/badrequest'),
             new OA\Response(response: '401', ref: '#/components/responses/unauthorized'),
         ],
@@ -145,7 +145,7 @@ class FhirOperationExportRestController
     )]
     #[OA\Get(
         path: '/fhir/Group/{id}/$export',
-        description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>",
+        description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>",
         tags: ['fhir'],
         parameters: [
             new OA\Parameter(
@@ -157,7 +157,7 @@ class FhirOperationExportRestController
             ),
         ],
         responses: [
-            new OA\Response(response: '200', description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>"),
+            new OA\Response(response: '200', description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>"),
             new OA\Response(response: '400', ref: '#/components/responses/badrequest'),
             new OA\Response(response: '401', ref: '#/components/responses/unauthorized'),
         ],
@@ -255,10 +255,10 @@ class FhirOperationExportRestController
      */
     #[OA\Get(
         path: '/fhir/$bulkdata-status',
-        description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>",
+        description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>",
         tags: ['fhir'],
         responses: [
-            new OA\Response(response: '200', description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>"),
+            new OA\Response(response: '200', description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>"),
             new OA\Response(response: '400', ref: '#/components/responses/badrequest'),
             new OA\Response(response: '401', ref: '#/components/responses/unauthorized'),
         ],
@@ -329,10 +329,10 @@ class FhirOperationExportRestController
      */
     #[OA\Delete(
         path: '/fhir/$bulkdata-status',
-        description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>",
+        description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>",
         tags: ['fhir'],
         responses: [
-            new OA\Response(response: '200', description: "The BULK FHIR Exports documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>"),
+            new OA\Response(response: '200', description: "The BULK FHIR Exports documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>"),
             new OA\Response(response: '400', ref: '#/components/responses/badrequest'),
             new OA\Response(response: '401', ref: '#/components/responses/unauthorized'),
         ],

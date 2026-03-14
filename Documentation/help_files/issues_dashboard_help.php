@@ -4,7 +4,7 @@
  * Issues Dashboard Help.
  *
  * @package   OpenEMR
- * @link      https://www.open-emr.org
+ * @link      #
  * @author Ranganath Pathak <pathak@scrs1.org>
  * @copyright Copyright (c) 2018 Ranganath Pathak <pathak@scrs1.org>
  * @license   https://github.com/openemr/openemr/blob/master/LICENSE GNU General Public License 3
@@ -272,7 +272,7 @@ require_once("../../interface/globals.php");
                     </p>
 
                     <p><?php echo xlt("More information about Issues can be found here");?>.
-                        <a href="https://www.open-emr.org/wiki/index.php/Issues_&_Immunizations" rel="noopener" target="_blank"><i class="fa fa-external-link-alt text-primary" aria-hidden="true" data-original-title="" title=""></i></a>
+                        <a href="#" rel="noopener" target="_blank"><i class="fa fa-external-link-alt text-primary" aria-hidden="true" data-original-title="" title=""></i></a>
                     </p>
                 </div>
             </div>

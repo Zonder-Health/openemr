@@ -6,7 +6,7 @@
  * this class cleans it up if it is needed.
  *
  * @package openemr
- * @link      https://www.open-emr.org
+ * @link      #
  * @author    Stephen Nielson <stephen@nielson.org>
  * @copyright Copyright (c) 2021 Stephen Nielson <stephen@nielson.org>
  * @license   https://github.com/openemr/openemr/blob/master/LICENSE GNU General Public License 3
@@ -59,7 +59,7 @@ class FhirDocumentRestController
      */
     #[OA\Get(
         path: '/fhir/Binary/{id}',
-        description: "Used for downloading binary documents generated either with BULK FHIR Export or with the \$docref CCD export operation.  Documentation can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>",
+        description: "Used for downloading binary documents generated either with BULK FHIR Export or with the \$docref CCD export operation.  Documentation can be found at <a href='#' target='_blank' rel='noopener'>#</a>",
         tags: ['fhir'],
         parameters: [
             new OA\Parameter(
@@ -73,7 +73,7 @@ class FhirDocumentRestController
         responses: [
             new OA\Response(
                 response: '200',
-                description: "The documentation for working with BULK FHIR or \$docref document exports can be found at <a href='https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API' target='_blank' rel='noopener'>https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page#API</a>"
+                description: "The documentation for working with BULK FHIR or \$docref document exports can be found at <a href='#' target='_blank' rel='noopener'>#</a>"
             ),
             new OA\Response(response: '400', ref: '#/components/responses/badrequest'),
             new OA\Response(response: '401', ref: '#/components/responses/unauthorized'),

@@ -69,7 +69,7 @@ class RegisterApiTestClientCommand extends Command
                 'client_secret' => $clientRepository->generateClientSecret(),
                 'registration_access_token' => $clientRepository->generateRegistrationAccessToken(),
                 'registration_client_uri_path' => $clientRepository->generateRegistrationClientUriPath(),
-                'contacts' => 'example@open-emr.org',
+                'contacts' => 'example@zonder.health',
                 'redirect_uris' => [$redirectUri],
                 'grant_types' => 'authorization_code|password|client_credentials',
                 'scope' => implode(" ", $scopes),

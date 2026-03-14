@@ -118,7 +118,7 @@ class ProductRegistrationService
         }
 
         $httpVerifySsl = (bool) (OEGlobalsBag::getInstance()->get('http_verify_ssl') ?? true);
-        $curl = curl_init('https://reg.open-emr.org/api/registration');
+        $curl = curl_init('http://localhost/disabled-registration');
         curl_setopt($curl, CURLOPT_POST, true);
         curl_setopt($curl, CURLOPT_POSTFIELDS, http_build_query($info));
         curl_setopt($curl, CURLOPT_RETURNTRANSFER, true);

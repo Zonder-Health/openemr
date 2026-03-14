@@ -69,7 +69,7 @@ $v_js_includes = $globalsBag->get('v_js_includes');
             <div class="modal-body">
                 <div>
                     <span><?php echo xlt('Please see forum or wiki'); ?>
-                <a href="<?php echo attr('https://community.open-emr.org/'); ?>" target="_blank"><?php echo xlt("Visit Forum"); ?></a>
+                <?php echo xlt("Contact Zonder support"); ?>
                     </span>
                 </div>
             </div>
