@@ -436,7 +436,7 @@ $GLOBALS_METADATA = [
         'openemr_name' => [
             xl('Application Title'),
             'text',
-            'OpenEMR',
+            'Zonder',
             xl('Application name used throughout the user interface.')
         ],
 

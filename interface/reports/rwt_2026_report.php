@@ -58,7 +58,7 @@ $end_date = '2026-09-30';
 
 <?php if (empty($_POST['start_button'])) { ?>
     <div class='mt-2 alert alert-primary' role='alert'>
-        <?php echo xlt("This report is required for OpenEMR instances in the United States that utilize ONC certification. This reports collects metrics that are used in Real World Testing that are required for the OpenEMR Foundation to maintain the ONC certification. This report calculates metrics from April 1, 2026 to September 30, 2026. Please run this report sometime in October or November of 2026 and then print it to a pdf and email the pdf to the OpenEMR Foundation at hello@open-emr.org. In the email, please confirm your practice is in the United States and state the clinical setting of your practice (this can be 'Primary/Specialty Care' setting, 'Behavioral Health Care' setting, or any other setting).") ?>
+        <?php echo xlt("This report is required for Zonder instances in the United States that utilize ONC certification. This reports collects metrics that are used in Real World Testing that are required for ONC certification. This report calculates metrics from April 1, 2026 to September 30, 2026. Please run this report sometime in October or November of 2026 and then print it to a pdf and contact the Zonder support team. In the email, please confirm your practice is in the United States and state the clinical setting of your practice (this can be 'Primary/Specialty Care' setting, 'Behavioral Health Care' setting, or any other setting).") ?>
     </div>
     <form method='post' name='theform' id='theform' action='rwt_2026_report.php' onsubmit='return top.restoreSession()'>
         <input type='hidden' name='csrf_token_form' value='<?php echo attr(CsrfUtils::collectCsrfToken('rwt_2026_report')); ?>' />
@@ -71,7 +71,7 @@ $end_date = '2026-09-30';
 <?php } else { ?>
     <div id='no_print_area' >
         <div class='mt-2 alert alert-primary' role='alert'>
-            <?php echo xlt("Please print this report to a pdf and email the pdf to the OpenEMR Foundation at hello@open-emr.org. In the email, please confirm your practice is in the United States and state the clinical setting of your practice (this can be 'Primary/Specialty Care' setting, 'Behavioral Health Care' setting, or any other setting).") ?>
+            <?php echo xlt("Please print this report to a pdf and contact the Zonder support team. In the email, please confirm your practice is in the United States and state the clinical setting of your practice (this can be 'Primary/Specialty Care' setting, 'Behavioral Health Care' setting, or any other setting).") ?>
         </div>
         <div class='mt-4'>
             <button type='button' class='btn btn-primary' onclick='window.print()'>
